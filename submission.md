@@ -1,8 +1,8 @@
 # Phiếu nộp bài · AIDD Hackathon 01 · Đề 01
 
-- Họ và tên — [điền họ tên]
-- Lớp — [điền mã lớp]
-- GitHub — [điền URL repo cá nhân]
+- Họ và tên — Nguyễn Đức Anh
+- Lớp — CNTT2
+- GitHub — https://github.com/Ducanhhhhh26/CNTT2_NguyenDucAnh_HackathonTest
 - Máy cá nhân — Windows · Java [java -version] · Gradle [gradle -v] · Node [node -v]
 
 ## 1. Quy trình và tài liệu
