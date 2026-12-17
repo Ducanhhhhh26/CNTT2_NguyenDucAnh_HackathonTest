@@ -1,0 +1,7 @@
+.idea/
+*.iml
+.env
+.gradle/
+build/
+node_modules/
+dist/
